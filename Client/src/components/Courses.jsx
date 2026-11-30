@@ -112,7 +112,7 @@ const Courses = () => {
         ))}
       </div>
 
-      <div className="absolute top-4/7 -right-7">
+      <div className="hidden absolute top-4/7 -right-7">
         <button className="p-3 rounded-full shadow-lg cursor-pointer border border-gray-300 bg-white hover:bg-gray-100">
           <ChevronRight size={26} />
         </button>

@@ -100,7 +100,7 @@ const PopularSkills = () => {
           <h2 className="text-4xl py-4 border-b border-b-gray-300 font-semibold">
             Popular Skills
           </h2>
-          <div className="my-8 flex justify-between items-center gap-5">
+          <div className="my-8 flex justify-between xl:items-center gap-5 flex-wrap">
             <div>
               <h2 className="mb-4 text-3xl font-semibold">
                 ChatGPT is a top skill
@@ -112,7 +112,7 @@ const PopularSkills = () => {
                 See ChatGPT courses <ChevronRight size={16} />
               </a>
               <p className="text-gray-400 text-sm py-1">5,628,327 learners</p>
-              <button className="my-7 px-16 py-2 border border-violet-500 rounded-lg text-violet-800 font-semibold cursor-pointer hover:bg-gray-200">
+              <button className="hidden md:inline-block my-7 px-16 py-2 border border-violet-500 rounded-lg text-violet-800 font-semibold cursor-pointer hover:bg-gray-200">
                 Show all trending skills ↝
               </button>
             </div>
@@ -132,8 +132,12 @@ const PopularSkills = () => {
                     </p>
                   </div>
                 ))}
+               
               </div>
             ))}
+             <button className="md:hidden w-full px-16 py-2 border border-violet-500 rounded-lg text-violet-800 font-semibold cursor-pointer hover:bg-gray-200">
+                Show all trending skills ↝
+              </button>
           </div>
         </div>
       </section>
@@ -141,7 +145,7 @@ const PopularSkills = () => {
       {/* Learn AI with Google */}
       <div className="w-[86%] mx-auto">
         <h2 className="text-4xl font-semibold">Learn AI with Google</h2>
-        <div className="bg-[#0D5F6B] my-7 p-5 rounded-2xl grid grid-cols-[1fr_3fr] gap-5">
+        <div className="bg-[#0D5F6B] my-7 p-5 rounded-2xl md:grid grid-cols-[1fr_3fr] gap-5">
             <a href="#">
           <div className="bg-white p-4 rounded-lg hover:bg-gray-100">
             <img src={GoogleLogo} alt="GoogleLogo" className="w-18" />
@@ -151,7 +155,7 @@ const PopularSkills = () => {
             <p className="font-light py-1">
               Build your AI fluency and get more done, faster.
             </p>
-            <ul className="flex items-center gap-1 text-xs text-gray-500 my-7">
+            <ul className="flex items-center gap-1 text-xs text-gray-500 my-2 md:my-7">
               <li className="border border-gray-400 rounded px-1 py-0.5">
                 ⭐ 4.6
               </li>
@@ -170,14 +174,14 @@ const PopularSkills = () => {
             </button>
           </div>
         </a>
-          <div className="relative grid grid-cols-4 items-end gap-4">
+          <div className="hidden relative md:grid grid-cols-2 lg:grid-cols-4 items-end gap-4">
             {AiSkills.map((aiskill,j) => (
             <div key={j} className="bg-white p-4 rounded-xl h-62 hover:bg-gray-100 cursor-pointer flex flex-col justify-between">
               <div>
                 <img src={aiskill.image} alt={aiskill.title} className="rounded-xl" />
                 <h3 className="my-2 text-lg font-semibold">{aiskill.title}</h3>
               </div>
-              <ul className="text-xs text-gray-500 flex items-center gap-1 ">
+              <ul className="text-xs text-gray-500 flex flex-wrap items-center gap-1 ">
                 {aiskill.course.map((data,k) => (
                 <li key={k} className="px-1 py-0.5 border border-gray-300 rounded">{data}</li>
                 ))}
