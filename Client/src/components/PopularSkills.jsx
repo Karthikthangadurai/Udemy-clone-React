@@ -97,12 +97,12 @@ const PopularSkills = () => {
     <>
       <section className="bg-gray-100 my-10 py-7">
         <div className="w-[86%] mx-auto">
-          <h2 className="text-4xl py-4 border-b border-b-gray-300 font-semibold">
+          <h2 className="text-2xl sm:text-4xl py-4 border-b border-b-gray-300 font-semibold">
             Popular Skills
           </h2>
           <div className="my-8 flex justify-between xl:items-center gap-5 flex-wrap">
             <div>
-              <h2 className="mb-4 text-3xl font-semibold">
+              <h2 className="mb-4 text-2xl sm:text-3xl font-semibold">
                 ChatGPT is a top skill
               </h2>
               <a
@@ -118,7 +118,7 @@ const PopularSkills = () => {
             </div>
             {Skills.map((skill, index) => (
               <div key={index}>
-                <h3 className="text-2xl font-bold">{skill.title}</h3>
+                <h3 className="text-xl sm:text-2xl font-bold">{skill.title}</h3>
                 {skill.learning.map((learn, i) => (
                   <div key={i} className="my-3">
                     <a
@@ -135,7 +135,7 @@ const PopularSkills = () => {
                
               </div>
             ))}
-             <button className="md:hidden w-full px-16 py-2 border border-violet-500 rounded-lg text-violet-800 font-semibold cursor-pointer hover:bg-gray-200">
+             <button className="md:hidden w-full py-2 border border-violet-500 rounded-lg text-violet-800 font-semibold cursor-pointer hover:bg-gray-200">
                 Show all trending skills ↝
               </button>
           </div>
@@ -144,18 +144,18 @@ const PopularSkills = () => {
 
       {/* Learn AI with Google */}
       <div className="w-[86%] mx-auto">
-        <h2 className="text-4xl font-semibold">Learn AI with Google</h2>
+        <h2 className="text-2xl sm:text-4xl font-semibold">Learn AI with Google</h2>
         <div className="bg-[#0D5F6B] my-7 p-5 rounded-2xl md:grid grid-cols-[1fr_3fr] gap-5">
             <a href="#">
           <div className="bg-white p-4 rounded-lg hover:bg-gray-100">
             <img src={GoogleLogo} alt="GoogleLogo" className="w-18" />
-            <h3 className="mt-3 text-2xl font-semibold">
+            <h3 className="mt-3 text-xl sm:text-2xl font-semibold">
               Google AI Professional Certificate
             </h3>
             <p className="font-light py-1">
               Build your AI fluency and get more done, faster.
             </p>
-            <ul className="flex items-center gap-1 text-xs text-gray-500 my-2 md:my-7">
+            <ul className="flex items-center gap-1 text-xs text-gray-500 my-2 md:my-7 flex-wrap sm:flex-nowrap">
               <li className="border border-gray-400 rounded px-1 py-0.5">
                 ⭐ 4.6
               </li>

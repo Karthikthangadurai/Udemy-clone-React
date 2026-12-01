@@ -25,7 +25,7 @@ const Links = [
 const Career = () => {
   return (
     <section className="w-[88%] mx-auto">
-      <h2 className="text-3xl font-semibold">
+      <h2 className="text-2xl sm:text-3xl font-semibold">
         Ready to reimagine your career?
       </h2>
       <p className="my-2 text-lg text-gray-600 font-light">
@@ -37,12 +37,12 @@ const Career = () => {
           <a key={index} href="#">
             <div className="p-5 border border-gray-200 rounded-2xl hover:bg-gray-100">
               <img src={link.image} alt={link.title} className="rounded-lg" />
-              <h3 className="text-lg font-semibold my-3">{link.title}</h3>
+              <h3 className="text-lg font-semibold my-2 sm:my-3">{link.title}</h3>
               <ul className="flex items-center gap-1">
                 {link.ratings.map((score, i) => (
                   <li
                     key={i}
-                    className="px-2 py-0.5 text-gray-500 text-xs border border-gray-300 rounded"
+                    className="px-1.5 py-1 sm:px-2 sm:py-0.5 text-gray-500 text-xs border border-gray-300 rounded"
                   >
                     {score}
                   </li>

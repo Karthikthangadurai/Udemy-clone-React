@@ -41,11 +41,11 @@ const Slidebar = () => {
                   alt="image"
                   className=" rounded-lg h-60 md:h-96"
                 />
-                <div className="absolute bottom-4 left-5 flex items-center md:gap-8 xl:gap-16 p-2 cursor-pointer bg-white shadow rounded-2xl hover:shadow-xl">
-                  <button className="bg-white m-4 md:mb-8 md:text-lg">
+                <div className="absolute bottom-2 left-2 w-[85%] p-3 sm:bottom-4 sm:left-5 flex items-center justify-evenly md:p-4 md:gap-5 cursor-pointer bg-white shadow rounded-2xl hover:shadow-xl">
+                  <button className="bg-white text-sm md:text-lg">
                     {link.buttonText}
                   </button>
-                  <button className="hidden md:inline-block bg-white mt-8 font-light">
+                  <button className="hidden md:inline-block bg-white font-light">
                     <ArrowRight size={18} />
                   </button>
                 </div>

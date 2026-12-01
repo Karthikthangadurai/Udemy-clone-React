@@ -134,13 +134,13 @@ const Footer = () => {
   return (
     <>
       <section className="mt-10">
-        <div className="bg-[#2A2B3F] text-white p-6 md:px-16 md:py-6 space-y-6 md:space-y-0 md:flex justify-between items-center gap-5 border-b border-b-white">
+        <div className="bg-[#2A2B3F] text-white p-6 lg:px-16 lg:py-6 space-y-6 lg:space-y-0 lg:flex justify-between items-center gap-5 border-b border-b-white">
           <h2 className="text-lg font-semibold">
             Top companies choose{" "}
             <a
               href="#"
               target="blank"
-              className="text-indigo-300 hover:underline"
+              className="text-violet-200 hover:underline"
             >
               Udemy Business
             </a>{" "}
@@ -154,19 +154,19 @@ const Footer = () => {
             ))}
           </ul>
         </div>
-        <div className="bg-[#2A2B3F] text-white p-6 md:px-16 md:py-6">
+        <div className="bg-[#2A2B3F] text-white p-6 lg:px-16 lg:py-6">
           <h2 className="text-lg font-semibold">
             Explore top skills and certifications
           </h2>
-          <div className="grid grid-cols-4 gap-2">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-5">
             {Skills.map((skill, index) => (
-              <div key={index} className="my-6">
+              <div key={index} className=" my-3 md:my-6">
                 <h3 className="font-semibold py-4">{skill.title}</h3>
                 <ul>
                   {skill.links.map((link, linkIndex) => (
                     <li
                       key={linkIndex}
-                      className="pb-0.5 font-light hover:underline cursor-pointer"
+                      className="pb-0.5 text-sm lg:text-base lg:font-light hover:underline cursor-pointer"
                     >
                       <a href={link.href}>{link.name}</a>
                     </li>
@@ -176,15 +176,15 @@ const Footer = () => {
             ))}
           </div>
         </div>
-        <div className="bg-[#202230] text-white p-6 md:px-16 md:py-8 grid grid-cols-4 gap-2 border-b border-b-white">
+        <div className="bg-[#202230] text-white p-6 lg:px-16 lg:py-8 grid grid-cols-1 md:grid-cols-4 gap-2 border-b border-b-white">
           {footerSection.map((section, index) => (
-            <div key={index}>
+            <div key={index} className="my-3">
               <h3 className="font-semibold py-4">{section.title}</h3>
               <ul>
                 {section.links.map((link, linkIndex) => (
                   <li
                     key={linkIndex}
-                    className="pb-0.5 font-light hover:underline cursor-pointer"
+                    className="pb-0.5 text-sm lg:text-base lg:font-light hover:underline cursor-pointer"
                   >
                     <a href={link.href}>{link.name}</a>
                   </li>
@@ -193,7 +193,7 @@ const Footer = () => {
             </div>
           ))}
         </div>
-        <div className="bg-[#202230] text-white p-6 md:px-16 md:py-6">
+        <div className="hidden md:block bg-[#202230] text-white p-6 lg:px-16 lg:py-6">
           <ul className="flex justify-between items-center gap-5 font-light">
             <li className="flex items-center gap-3">
               <a href="#">
@@ -211,6 +211,28 @@ const Footer = () => {
                 <MdOutlineLanguage size={20} className="text-gray-300" />
               </span>
               <span>English</span>
+            </li>
+          </ul>
+        </div>
+
+        <div className="md:hidden bg-[#202230] text-white p-6 md:px-16 md:py-6">
+          <ul className="flex flex-col gap-8 font-light">
+            <li className="flex items-center gap-1 cursor-pointer font-semibold">
+              <span>
+                <MdOutlineLanguage size={20} className="text-gray-300" />
+              </span>
+              <span>English</span>
+            </li>
+            <li>
+              <a href="#" className="hover:underline">
+                Cookie settings
+              </a>
+            </li>
+             <li className="flex items-center gap-3">
+              <a href="#">
+                <img src={logo} alt="Udemylogo" className="w-20 lg:w-24" />
+              </a>
+              <span>&copy; 2026 Udemy, Inc.</span>
             </li>
           </ul>
         </div>
