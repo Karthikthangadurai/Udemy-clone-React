@@ -13,16 +13,6 @@ const Hero = () => {
         {/* Small Screen Image */}
         <div className="inline-block md:hidden">
           <img src={herosm1} alt="small images" className="relative w-full" />
-
-          {/* Left Button */}
-          <button className="absolute top-44 left-4 bg-white rounded-full p-2 cursor-pointer hover:bg-gray-100">
-            <ChevronLeft />
-          </button>
-
-          {/* Right button */}
-          <button className="absolute top-1 right-4 bg-white rounded-full p-2 cursor-pointer hover:bg-gray-100">
-            <ChevronRight />
-          </button>
         </div>
 
         {/* Big Screen Image */}
@@ -30,12 +20,12 @@ const Hero = () => {
           <img src={hero1} alt="big Images" className="w-full" />
 
           {/* Left Button */}
-          <button className="absolute top-48 left-4 bg-white rounded-full p-2 cursor-pointer hover:bg-gray-100">
+          <button className="absolute md:top-18 lg:top-28 xl:top-38 left-4 bg-white rounded-full p-2 cursor-pointer hover:bg-gray-100">
             <ChevronLeft />
           </button>
 
           {/* Right button */}
-          <button className="absolute top-48 right-4 bg-white rounded-full p-2 cursor-pointer hover:bg-gray-100">
+          <button className="absolute md:top-18 lg:top-28 xl:top-38 right-4 bg-white rounded-full p-2 cursor-pointer hover:bg-gray-100">
             <ChevronRight />
           </button>
         </div>

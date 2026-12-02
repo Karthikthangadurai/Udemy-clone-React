@@ -1,28 +1,30 @@
 import React from "react";
 import Navbar from "../components/Navbar";
-import Hero from "../components/Hero";
-import Slidebar from "../components/Slidebar";
-import Courses from "../components/Courses";
-import SubscriptionCard from "../components/SubscriptionCard";
+import Hero from "../sections/Hero";
+import Slidebar from "../sections/Slidebar";
+import Courses from "../sections/Courses";
+import Career from "../sections/Career";
+import Skills from "../sections/Skills";
+import SubscriptionCard from "../sections/SubscriptionCard";
+import Card from "../sections/Card";
+import PopularSkills from "../sections/PopularSkills";
 import Footer from "../components/Footer";
-import Career from "../components/Career";
-import PopularSkills from "../components/PopularSkills";
-import Card from "../components/Card";
-import Skills from "../components/Skills";
 
 const Home = () => {
   return (
     <>
-      <Navbar />
-      <Hero />
-      <Slidebar />
-      <Courses />
-      <SubscriptionCard />
-      <Skills />
-      <Card />
-      <Career />
-      <PopularSkills />
-      <Footer />
+    <Navbar/>
+    <main>
+      <Hero/>
+      <Slidebar/>
+      <Courses/>
+      <SubscriptionCard/>
+      <Skills/>
+      <Card/>
+      <Career/>
+      <PopularSkills/>
+    </main>
+    <Footer/>
     </>
   );
 };
