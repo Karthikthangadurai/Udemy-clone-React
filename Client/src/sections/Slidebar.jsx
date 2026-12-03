@@ -53,7 +53,7 @@ const Slidebar = () => {
             ))}
           </div>
 
-          <div className="flex gap-7 justify-center items-center">
+          <div className="hidden md:flex gap-7 justify-center items-center">
             <button className="p-2 rounded-full shadow-lg cursor-pointer border border-gray-100">
               <ChevronLeft size={20} />
             </button>
@@ -65,6 +65,7 @@ const Slidebar = () => {
               <ChevronRight size={20} />
             </button>
           </div>
+          <button className="text-violet-700 font-semibold bg-white rounded-lg shadow p-2 cursor-pointer hover:bg-violet-600 hover:text-white transition md:hidden">Show more</button>
         </div>
       </div>
     </section>

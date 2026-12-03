@@ -38,7 +38,7 @@ const Course = [
     image: image4,
     title: "100 Days of Code TM: The Complete Python Pro Bootcamp",
     tutor: "Dr. Angela Yu, Developer and Lead Instructor",
-    sale: "Bestseller",
+    sale: "Role Play",
     ratings: ["⭐ 4.7", "439,734 ratings"],
     fees: "3,199.00",
   },
@@ -89,7 +89,7 @@ const Courses = () => {
               <h2 className="xl:text-lg font-semibold mt-2">{course.title}</h2>
               <p className="text-xs text-black/50 mb-5">{course.tutor}</p>
               <ul className="flex items-center gap-1 my-4 flex-wrap">
-                <li className="border border-gray-300 rounded px-2 py-0.5 text-[13px] font-bold bg-[#C2E9EB] text-[#0D5261]">
+                <li className={`border border-gray-300 rounded px-2 py-0.5 text-[13px] font-bold ${course.sale === "Bestseller" ? 'bg-[#C2E9EB] text-[#0D5261]' : 'bg-violet-300 text-violet-900' }`}>
                   {course.sale}
                 </li>
                 {course.ratings.map((score, i) => (
