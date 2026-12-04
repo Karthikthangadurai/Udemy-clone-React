@@ -1,4 +1,5 @@
 import React from "react";
+import { useState } from "react";
 import footer1 from "../assets/images/footer1.svg";
 import footer2 from "../assets/images/footer2.svg";
 import footer3 from "../assets/images/footer3.svg";
@@ -131,6 +132,12 @@ const footerSection = [
 ];
 
 const Footer = () => {
+
+  const [activeIndex, setActiveIndex] = useState(null);
+  const handleToggle = (index) => {
+    setActiveIndex(activeIndex === index ? null : index);
+    };
+
   return (
     <>
       <section className="mt-10">
@@ -158,7 +165,7 @@ const Footer = () => {
           <h2 className="text-lg font-semibold">
             Explore top skills and certifications
           </h2>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-5">
+          <div className="hidden md:grid grid-cols-2 md:grid-cols-4 gap-5">
             {Skills.map((skill, index) => (
               <div key={index} className=" my-3 md:my-6">
                 <h3 className="font-semibold py-4">{skill.title}</h3>
@@ -175,6 +182,42 @@ const Footer = () => {
               </div>
             ))}
           </div>
+
+          {/* Mobile View */}
+
+        <div className="md:hidden category-list">
+        {Skills.map((category, index) => (
+          <div className="category" key={index}>
+
+            <button
+              className="category-button"
+              onClick={() => handleToggle(index)}
+            >
+              <span>{category.title}</span>
+
+              <span
+                className={`arrow ${
+                  activeIndex === index ? "rotate" : ""
+                }`}
+              >
+                ⌄
+              </span>
+            </button>
+
+            {activeIndex === index && (
+              <ul className="dropdown-list">
+                {category.links.map((link, linkIndex) => (
+                  <li key={linkIndex}>
+                    <a href={link.href}>{link.name}</a>
+                  </li>
+                ))}
+              </ul>
+            )}
+
+          </div>
+        ))}
+      </div>
+
         </div>
         <div className="bg-[#202230] text-white p-6 lg:px-16 lg:py-8 grid grid-cols-1 md:grid-cols-4 gap-2 border-b border-b-white">
           {footerSection.map((section, index) => (
