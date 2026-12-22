@@ -6,7 +6,14 @@ import herosm2 from "../assets/hero-sm2.png";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { IoIosSearch } from "react-icons/io";
 
+const images = [hero1,hero2,herosm1,herosm2]
+
 const Hero = () => {
+
+ const [item,setItem] =useState(images)
+ console.log(item[images])
+
+
   return (
     <section className="xl:w-[88%] mx-auto">
       <div className="relative">
@@ -17,15 +24,15 @@ const Hero = () => {
 
         {/* Big Screen Image */}
         <div className=" relative hidden md:inline-block">
-          <img src={hero1} alt="big Images" className="w-full" />
+          <img src={item[0]} alt="big Images" className="w-full" />
 
           {/* Left Button */}
-          <button className="absolute md:top-18 lg:top-28 xl:top-38 left-4 bg-white rounded-full p-2 cursor-pointer hover:bg-gray-100">
+          <button onClick={()=>setItem(count-1)} className="absolute md:top-18 lg:top-28 xl:top-38 left-4 bg-white rounded-full p-2 cursor-pointer hover:bg-gray-100">
             <ChevronLeft />
           </button>
 
           {/* Right button */}
-          <button className="absolute md:top-18 lg:top-28 xl:top-38 right-4 bg-white rounded-full p-2 cursor-pointer hover:bg-gray-100">
+          <button onClick={()=>setItem()} className="absolute md:top-18 lg:top-28 xl:top-38 right-4 bg-white rounded-full p-2 cursor-pointer hover:bg-gray-100">
             <ChevronRight />
           </button>
         </div>
