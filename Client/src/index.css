@@ -83,7 +83,7 @@ body {
   }
 }
 
-.card:hover .carddetails{
+.shoppingcart:hover .shoppingcartdetails{
     display: block;
 }
 

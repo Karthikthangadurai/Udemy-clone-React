@@ -6,13 +6,19 @@ import herosm2 from "../assets/hero-sm2.png";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { IoIosSearch } from "react-icons/io";
 
-const images = [hero1,hero2,herosm1,herosm2]
+const images = [hero1, hero2];
 
 const Hero = () => {
+  const [current, setCurrent] = useState(0);
 
- const [item,setItem] =useState(images)
- console.log(item[images])
+  const prevSlide = () => {
+    setCurrent((prev) => (prev - 1 + images.length) % images.length);
+    console.log(current);
+  };
 
+  const nextSlide = () => {
+    setCurrent((prev) => (prev + 1) % images.length);
+  };
 
   return (
     <section className="xl:w-[88%] mx-auto">
@@ -24,15 +30,28 @@ const Hero = () => {
 
         {/* Big Screen Image */}
         <div className=" relative hidden md:inline-block">
-          <img src={item[0]} alt="big Images" className="w-full" />
+          <div
+            className="flex transition-transform duration-1000 ease-in-out"
+            style={{ transform: `translateX(-${current * 100}%)` }}
+          >
+            {images.map((src, index) => (
+              <img key={index} src={src} alt="big Images" className="w-full" />
+            ))}
+          </div>
 
           {/* Left Button */}
-          <button onClick={()=>setItem(count-1)} className="absolute md:top-18 lg:top-28 xl:top-38 left-4 bg-white rounded-full p-2 cursor-pointer hover:bg-gray-100">
+          <button
+            onClick={prevSlide}
+            className="absolute md:top-18 lg:top-28 xl:top-38 left-4 bg-white rounded-full p-2 cursor-pointer hover:bg-gray-100"
+          >
             <ChevronLeft />
           </button>
 
           {/* Right button */}
-          <button onClick={()=>setItem()} className="absolute md:top-18 lg:top-28 xl:top-38 right-4 bg-white rounded-full p-2 cursor-pointer hover:bg-gray-100">
+          <button
+            onClick={nextSlide}
+            className="absolute md:top-18 lg:top-28 xl:top-38 right-4 bg-white rounded-full p-2 cursor-pointer hover:bg-gray-100"
+          >
             <ChevronRight />
           </button>
         </div>
