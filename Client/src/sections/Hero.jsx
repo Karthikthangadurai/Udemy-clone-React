@@ -29,7 +29,7 @@ const Hero = () => {
         </div>
 
         {/* Big Screen Image */}
-        <div className=" relative hidden md:inline-block">
+        <div className="hidden relative md:inline-block overflow-hidden w-full mx-auto">
           <div
             className="flex transition-transform duration-1000 ease-in-out"
             style={{ transform: `translateX(-${current * 100}%)` }}
@@ -42,7 +42,7 @@ const Hero = () => {
           {/* Left Button */}
           <button
             onClick={prevSlide}
-            className="absolute md:top-18 lg:top-28 xl:top-38 left-4 bg-white rounded-full p-2 cursor-pointer hover:bg-gray-100"
+            className="absolute top-1/2 left-4 transform -translate-y-1/2 text-xs md:text-base bg-white/85 hover:bg-white p-1 md:p-2 rounded-full shadow cursor-pointer"
           >
             <ChevronLeft />
           </button>
@@ -50,7 +50,7 @@ const Hero = () => {
           {/* Right button */}
           <button
             onClick={nextSlide}
-            className="absolute md:top-18 lg:top-28 xl:top-38 right-4 bg-white rounded-full p-2 cursor-pointer hover:bg-gray-100"
+            className="absolute top-1/2 right-4 transform -translate-y-1/2 text-xs md:text-base bg-white/85 hover:bg-white p-1 md:p-2 rounded-full shadow cursor-pointer"
           >
             <ChevronRight />
           </button>

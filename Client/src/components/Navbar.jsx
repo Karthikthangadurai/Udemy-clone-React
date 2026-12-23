@@ -1,11 +1,12 @@
 import React from "react";
+import {Link} from "react-router-dom"
 import { MdOutlineShoppingCart, MdLanguage, MdMenu } from "react-icons/md";
 import { IoIosSearch } from "react-icons/io";
 import logo from "../assets/udemy-logo.png";
 
 const Navbar = () => {
   return (
-    <header className="p-2 md:p-3 bg-white shadow sticky top-0 z-10">
+    <header className="p-2 md:p-3 bg-white shadow-lg sticky top-0 z-10">
       <nav className="text-black/70 flex justify-between md:justify-evenly items-center gap-1">
         {/* Mobile view */}
         <div className="md:hidden p-2 rounded-lg text-black/75 cursor-pointer hover:bg-gray-100">
@@ -15,9 +16,9 @@ const Navbar = () => {
         </div>
 
         <div className="text-black text-linear-to-l from-purple-400 to-violet-600 cursor-pointer">
-          <a href="#">
+          <Link to={"/"}>
             <img src={logo} alt="Udemy" className="w-20 lg:w-24" />
-          </a>
+          </Link>
         </div>
 
         <div className="flex justify-between items-center md:hidden">
@@ -72,14 +73,14 @@ const Navbar = () => {
           </div>
         </div>
         <div className="hidden md:inline-block text-sm">
-          <button className="px-3 lg:px-4 py-2 font-bold text-violet-600 border border-violet-700 rounded-lg cursor-pointer hover:bg-gray-100 ">
+          <Link to={"/login"} className="px-3 lg:px-4 py-2 font-bold text-violet-600 border border-violet-700 rounded-lg cursor-pointer hover:bg-gray-100 ">
             Log in
-          </button>
+          </Link>
         </div>
         <div className="hidden md:inline-block text-sm">
-          <button className="px-3 py-2 bg-violet-700 text-white border font-bold rounded-lg cursor-pointer hover:bg-purple-700">
+          <Link to={"/signup"} className="px-3 py-2 bg-violet-700 text-white border font-bold rounded-lg cursor-pointer hover:bg-purple-700">
             Sign up
-          </button>
+          </Link>
         </div>
         <div className="hidden md:inline-block text-black/80 p-2 border border-purple-700 rounded-md hover:bg-gray-100 ">
           <a href="#">
