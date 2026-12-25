@@ -13,7 +13,7 @@ const Login = () => {
       </div>
       <div className="basis-lg xl:basis-md">
         <h1 className="mt-2 mb-4 md:text-xl lg:text-3xl font-semibold text-center">Log in to continue your learning journey</h1>
-        <input className="my-5 p-5 text-sm border border-gray-300 rounded w-full placeholder-black hover:border-amber-400 focus:outline-purple-500" type="text" placeholder="Email or Phone Number" />
+        <input className="my-5 p-5 text-sm border border-gray-300 rounded w-full placeholder-black hover:border-amber-400 hover:bg-gray-50 focus:outline-purple-500" type="text" placeholder="Email or Phone Number" />
         <br />
         <button className="bg-violet-700 text-white w-full px-4 py-3 font-semibold rounded-lg hover:bg-purple-600 transition cursor-pointer">Continue</button>
         <p className="md:hidden my-6 text-center text-sm text-gray-400">---------------- Other log in options ----------------</p>
