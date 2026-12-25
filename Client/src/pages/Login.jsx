@@ -6,12 +6,12 @@ import Loginimgsm from "../assets/loginimgsm.png";
 
 const Login = () => {
   return (
-    <section className="bg-white p-4 md:p-8 md:w-[55%] md:mx-auto lg:w-full lg:flex justify-evenly items-center gap-20">
+    <section className="bg-white p-4 md:p-8 md:w-[55%] md:mx-auto lg:w-full lg:flex justify-evenly items-center gap-20 xl:gap-0">
       <div className="">
         <img src={Loginimg} alt="LoginImage" width={620} className="hidden lg:block"/>
         <img src={Loginimgsm} alt="LoginImagesm" width={620} className="lg:hidden"/>
       </div>
-      <div className="basis-lg">
+      <div className="basis-lg xl:basis-md">
         <h1 className="mt-2 mb-4 md:text-xl lg:text-3xl font-semibold text-center">Log in to continue your learning journey</h1>
         <input className="my-5 p-5 text-sm border border-gray-300 rounded w-full placeholder-black hover:border-amber-400 focus:outline-purple-500" type="text" placeholder="Email or Phone Number" />
         <br />
