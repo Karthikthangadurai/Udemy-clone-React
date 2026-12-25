@@ -78,7 +78,7 @@ const Navbar = () => {
           </Link>
         </div>
         <div className="hidden md:inline-block text-sm">
-          <Link to={"/signup"} className="px-3 py-2 bg-violet-700 text-white border font-bold rounded-lg cursor-pointer hover:bg-purple-700">
+          <Link to={"/signup"} className="px-3 py-2 bg-violet-700 text-white font-bold rounded-lg cursor-pointer hover:bg-purple-700">
             Sign up
           </Link>
         </div>

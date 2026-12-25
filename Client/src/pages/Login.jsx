@@ -2,19 +2,23 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { FaGoogle, FaFacebook, FaApple } from "react-icons/fa";
 import Loginimg from "../assets/loginimg.png";
+import Loginimgsm from "../assets/loginimgsm.png";
 
 const Login = () => {
   return (
-    <section className="bg-white flex justify-evenly items-center">
-      <div>
-        <img src={Loginimg} alt="LoginImage" width={650} />
+    <section className="bg-white p-4 md:p-8 md:w-[55%] md:mx-auto lg:w-full lg:flex justify-evenly items-center gap-20">
+      <div className="">
+        <img src={Loginimg} alt="LoginImage" width={620} className="hidden lg:block"/>
+        <img src={Loginimgsm} alt="LoginImagesm" width={620} className="lg:hidden"/>
       </div>
-      <div className="basis-md">
-        <h1 className="mb-4 text-3xl font-bold text-center">Log in to continue your learning journey</h1>
-        <input className="my-5 p-5 text-sm border border-gray-400 rounded w-full placeholder-black hover:border-amber-400 focus:outline-purple-500" type="text" placeholder="Email or Phone Number" />
+      <div className="basis-lg">
+        <h1 className="mt-2 mb-4 md:text-xl lg:text-3xl font-semibold text-center">Log in to continue your learning journey</h1>
+        <input className="my-5 p-5 text-sm border border-gray-300 rounded w-full placeholder-black hover:border-amber-400 focus:outline-purple-500" type="text" placeholder="Email or Phone Number" />
         <br />
         <button className="bg-violet-700 text-white w-full px-4 py-3 font-semibold rounded-lg hover:bg-purple-600 transition cursor-pointer">Continue</button>
-        <p className="my-8 text-center text-sm text-gray-400">-------------------------------- Other log in options --------------------------------</p>
+        <p className="md:hidden my-6 text-center text-sm text-gray-400">---------------- Other log in options ----------------</p>
+        <p className="hidden md:block xl:hidden my-8 text-center text-sm text-gray-400">----------------------- Other log in options -----------------------</p>
+        <p className="hidden xl:block my-8 text-center text-sm text-gray-400">-------------------------------- Other log in options --------------------------------</p>
         <ul className="flex justify-center items-center gap-7">
           <li className="p-3 border border-purple-600 rounded-lg text-lime-500 hover:bg-gray-100 transition cursor-pointer">
             <FaGoogle size={24} />
