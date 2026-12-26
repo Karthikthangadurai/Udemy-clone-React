@@ -7,7 +7,7 @@ import Loginimgsm from "../assets/loginimgsm.png";
 const Login = () => {
   return (
     <section className="bg-white p-4 md:p-8 md:w-[55%] md:mx-auto lg:w-full lg:flex justify-evenly items-center gap-20 xl:gap-0">
-      <div className="">
+      <div>
         <img src={Loginimg} alt="LoginImage" width={620} className="hidden lg:block"/>
         <img src={Loginimgsm} alt="LoginImagesm" width={620} className="lg:hidden"/>
       </div>

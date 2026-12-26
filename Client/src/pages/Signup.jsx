@@ -2,15 +2,17 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { FaGoogle, FaFacebook, FaApple } from "react-icons/fa";
 import Loginimg from "../assets/loginimg.png";
+import Loginimgsm from "../assets/loginimgsm.png";
 
 const Signup = () => {
   return (
-    <section className="p-8 flex justify-evenly items-center">
+    <section className="bg-white p-4 md:p-8 md:w-[55%] md:mx-auto lg:w-full lg:flex justify-evenly items-center gap-20 xl:gap-0">
       <div>
-        <img src={Loginimg} alt="Loginimage" width={640} />
+        <img src={Loginimg} alt="Loginimage" width={640} className="hidden lg:block"/>
+        <img src={Loginimgsm} alt="LoginImagesm" width={620} className="lg:hidden"/>
       </div>
       <div className="basis-lg xl:basis-md">
-        <h1 className="text-3xl font-semibold text-center">
+        <h1 className="mt-4 mb-4 md:text-xl lg:text-3xl font-semibold text-center">
           Sign up with email
         </h1>
         <input
